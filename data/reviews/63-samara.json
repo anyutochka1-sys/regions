@@ -1,7 +1,7 @@
 {
   "region_id": "63",
   "region": "Самарская область",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-07",
   "status": "awaiting_sources",
   "source_inventory_complete": true,
   "independent_pass_complete": true,
@@ -3116,6 +3116,101 @@
           "scope": "fns",
           "official_url": "https://www.nalog.gov.ru/rn63/",
           "observation": "На доступной странице ФНС Самарской области за проверенный период не выявлено нового изменения региональной семейной налоговой льготы."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_monitoring_date": "2026-11-30",
+      "result": "incomplete_official_primary_source_access_with_new_pending_municipal_procedure_change",
+      "confirmed_changes": [],
+      "public_cards_changed": [],
+      "full_legal_review_complete": false,
+      "scope": "Повторно прочитаны все 6 карточек и 96 позиций перечня. Проверены индексируемые публикации 01.12.2026–07.12.2026, муниципальные меры Самары и Тольятти, архивные переходы, меры СВО и контрольные акты № 222/493, № 821/494, № 1060 и Закон № 122-ГД.",
+      "source_access": [
+        {
+          "url": "https://publication.pravo.gov.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://pravo.samregion.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://samregion.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://sociosam.ru/",
+          "result": "available"
+        },
+        {
+          "url": "https://sfr.gov.ru/branches/samara/news/",
+          "result": "available"
+        },
+        {
+          "url": "https://www.nalog.gov.ru/rn63/",
+          "result": "available"
+        },
+        {
+          "url": "https://www.tgl.ru/documentation/obj?obj=39286",
+          "result": "official_text_indexed_by_search_but_direct_open_unavailable"
+        }
+      ],
+      "future_effective_date_guard": "Изменения с 01.01.2027 и 01.04.2027 не применялись досрочно, включая ранее отмеченные № 787, № 687, № 694 и № 2790-п/1.",
+      "observations": [
+        {
+          "status": "needs_review_no_card_change",
+          "source_item": "additional-municipal-togliatti-2920",
+          "request_groups": [
+            20,
+            29
+          ],
+          "jurisdiction": "городской округ Тольятти",
+          "document": "Постановление администрации городского округа Тольятти от 27.11.2026 № 2920-п/1",
+          "official_url": "https://www.tgl.ru/documentation/obj?obj=39286",
+          "previous_value": "Административный регламент муниципальной услуги по единовременной денежной выплате гражданам в трудной жизненной ситуации по постановлению от 22.12.2025 № 2744-п/1.",
+          "reported_new_value": "Уточнены каналы размещения информации об услуге и межведомственные источники; изменение размера выплаты, круга получателей или основания права в индексированном тексте не выявлено.",
+          "effective_date": "после дня официального опубликования; точная дата не подтверждена чтением открывшейся первичной страницы",
+          "observation": "Официальная страница индексируется с полным текстовым фрагментом, но напрямую не открылась. Карточка не создана и существующие значения не менялись."
+        },
+        {
+          "status": "no_new_confirmed_change_in_accessible_sources",
+          "scope": "tracked_acts_222_493_821_494_1060_122gd",
+          "request_groups": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "documents": [
+            "приказ № 222/493",
+            "приказ № 821/494",
+            "постановление № 1060",
+            "Закон Самарской области № 122-ГД"
+          ],
+          "observation": "Новых однозначно подтверждённых поправок за 01–07.12.2026 не обнаружено. Это не доказывает отсутствие изменений, поскольку первичные правовые порталы недоступны."
+        },
+        {
+          "status": "no_card_change",
+          "scope": "sfr_and_sociosam",
+          "official_urls": [
+            "https://sfr.gov.ru/branches/samara/news/",
+            "https://sociosam.ru/"
+          ],
+          "observation": "Доступные публикации СФР и sociosam.ru за проверенный период не содержат нового изменения региональной семейной меры."
+        },
+        {
+          "status": "needs_review",
+          "scope": "carried_forward_pending_acts",
+          "documents": [
+            "Постановление Правительства Самарской области от 10.11.2026 № 787",
+            "Постановление Администрации городского округа Самара от 09.11.2026 № 1075",
+            "Постановление администрации Тольятти от 17.11.2026 № 2790-п/1",
+            "Постановление Правительства Самарской области от 13.11.2026 № 801",
+            "Постановления Правительства Самарской области от 20.10.2026 № 687 и от 22.10.2026 № 694"
+          ],
+          "observation": "Ранее найденные изменения и будущие значения остаются needs_review; первичные редакции не прочитаны, значения 2027 года не применялись."
         }
       ]
     }
