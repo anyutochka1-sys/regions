@@ -1,6 +1,6 @@
 {
   "region_id": "24",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-14",
   "status": "whole_source_list_reviewed_with_specific_open_questions",
   "workflow": "Завершить Красноярский край до перехода к следующему региону.",
   "next_regions": [
@@ -5013,6 +5013,113 @@
             "SVO-25"
           ],
           "observation": "Акты № 887-п, № 890-п, № 886-п, № 898-п, городские № 1104, № 1124 и № 1139 остаются needs_review до чтения полных первичных текстов. Будущие значения и переходные сроки 2027 года досрочно не применялись."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "baseline_monitoring_date": "2026-12-07",
+      "result": "incomplete_official_primary_source_access_with_pending_2027_budget_law_no_card_changes",
+      "confirmed_changes": [],
+      "public_cards_changed": [],
+      "full_legal_review_complete": false,
+      "scope": "Повторно прочитаны все 76 карточек, 70 основных позиций и 25 пунктов СВО. Проверены индексируемые публикации 08.12.2026–14.12.2026, архивные переходы, меры СВО, муниципальные меры Красноярска, краевой бюджет на 2027–2029 годы, источники СФР и ФНС.",
+      "source_access": [
+        {
+          "url": "https://zakon.krskstate.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://publication.pravo.gov.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://krskstate.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://szn24.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://admkrsk.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://sfr.gov.ru/branches/krasnoyarsk/",
+          "result": "available"
+        },
+        {
+          "url": "https://www.nalog.gov.ru/rn24/",
+          "result": "available_via_indexed_official_pdf"
+        }
+      ],
+      "pending_amendments_carried_forward": [
+        "Постановление № 887-п от 03.11.2026 — источник item 6",
+        "Постановление № 890-п от 03.11.2026 — источник item 10 и SVO-21",
+        "Постановление № 886-п от 03.11.2026 — источники items 47,49",
+        "Постановление № 898-п от 06.11.2026 — items 15,16 и SVO-25",
+        "Постановление администрации Красноярска № 1104 от 12.11.2026 — item 65 и SVO-4",
+        "Постановление администрации Красноярска № 1124 от 13.11.2026 — item 64 и SVO-3",
+        "Постановление администрации Красноярска № 1139 от 18.11.2026 — отдельная муниципальная мера, карточка не создана"
+      ],
+      "observations": [
+        {
+          "status": "needs_review",
+          "source_items": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "13",
+            "15",
+            "16",
+            "20",
+            "22",
+            "53"
+          ],
+          "document": "Закон Красноярского края о краевом бюджете на 2027 год и плановый период 2028–2029 годов",
+          "discovery_urls": [
+            "https://www.interfax-russia.ru/siberia/main/krasnoyarskiy-kray-prinyal-byudzhet-2027-s-deficitom-10-7-rashodov",
+            "https://spkrk.ru/wp-content/uploads/2026/11/%D0%97%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%D0%B0-2027-2029-%D0%BE%D1%82-17.11.2026.pdf"
+          ],
+          "previous_value": "Действующий бюджетный закон на 2026 год устанавливал общий коэффициент индексации 1,062 на 2026 год и 1,0 в плановом периоде 2027–2028 годов.",
+          "reported_new_value": "11.12.2026 Законодательное Собрание приняло во втором окончательном чтении бюджет на 2027–2029 годы; параметры доходов и расходов опубликованы в сообщениях, но коэффициенты индексации и подписанный текст закона не получены.",
+          "effective_date": "не подтверждена; закон должен быть подписан и официально опубликован",
+          "observation": "Факт принятия бюджета не равен вступлению закона в силу и не подтверждает индексацию конкретной выплаты. Суммы краевого маткапитала и иных карточек не менялись."
+        },
+        {
+          "status": "no_card_change",
+          "scope": "sfr",
+          "official_url": "https://sfr.gov.ru/branches/krasnoyarsk/",
+          "observation": "Публикации СФР 09–10.12.2026 касаются федеральных мер для участников СВО, поствакцинальных осложнений и работы сервисов; новых региональных условий карточек не подтверждают."
+        },
+        {
+          "status": "no_card_change",
+          "scope": "fns",
+          "official_url": "https://www.nalog.gov.ru/html/sites/www.rn24.nalog.ru/nvkk/04-2026.pdf",
+          "observation": "Выпуск «Налоговых вестей Красноярского края» от 09.12.2026 разъясняет федеральные социальные и долгосрочные налоговые вычеты; изменения региональной семейной налоговой льготы не выявлено."
+        },
+        {
+          "status": "needs_review",
+          "scope": "carried_forward_pending_acts",
+          "source_items": [
+            "6",
+            "10",
+            "47",
+            "49",
+            "15",
+            "16",
+            "64",
+            "65",
+            "SVO-3",
+            "SVO-4",
+            "SVO-21",
+            "SVO-25"
+          ],
+          "observation": "Ранее найденные акты остаются needs_review до чтения полных первичных текстов. Будущие нормативы и переходные сроки 2027 года досрочно не применялись."
         }
       ]
     }
