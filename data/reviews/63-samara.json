@@ -1,7 +1,7 @@
 {
   "region_id": "63",
   "region": "Самарская область",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-14",
   "status": "awaiting_sources",
   "source_inventory_complete": true,
   "independent_pass_complete": true,
@@ -3199,6 +3199,104 @@
             "https://sociosam.ru/"
           ],
           "observation": "Доступные публикации СФР и sociosam.ru за проверенный период не содержат нового изменения региональной семейной меры."
+        },
+        {
+          "status": "needs_review",
+          "scope": "carried_forward_pending_acts",
+          "documents": [
+            "Постановление Правительства Самарской области от 10.11.2026 № 787",
+            "Постановление Администрации городского округа Самара от 09.11.2026 № 1075",
+            "Постановление администрации Тольятти от 17.11.2026 № 2790-п/1",
+            "Постановление Правительства Самарской области от 13.11.2026 № 801",
+            "Постановления Правительства Самарской области от 20.10.2026 № 687 и от 22.10.2026 № 694"
+          ],
+          "observation": "Ранее найденные изменения и будущие значения остаются needs_review; первичные редакции не прочитаны, значения 2027 года не применялись."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "baseline_monitoring_date": "2026-12-07",
+      "result": "incomplete_official_primary_source_access_no_confirmed_card_changes",
+      "confirmed_changes": [],
+      "public_cards_changed": [],
+      "full_legal_review_complete": false,
+      "scope": "Повторно прочитаны все 6 карточек и 96 позиций перечня. Проверены индексируемые публикации 08.12.2026–14.12.2026, муниципальные меры Самары и Тольятти, архивные переходы, меры СВО, источники СФР, sociosam.ru и контрольные акты № 222/493, № 821/494, № 1060 и Закон № 122-ГД.",
+      "source_access": [
+        {
+          "url": "https://publication.pravo.gov.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://pravo.samregion.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://samregion.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://samadm.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://tgl.ru/",
+          "result": "unavailable"
+        },
+        {
+          "url": "https://sociosam.ru/",
+          "result": "available"
+        },
+        {
+          "url": "https://sfr.gov.ru/branches/samara/",
+          "result": "available"
+        },
+        {
+          "url": "https://www.nalog.gov.ru/rn63/",
+          "result": "unavailable"
+        }
+      ],
+      "future_effective_date_guard": "Изменения с 01.01.2027 и 01.04.2027 не применялись досрочно, включая ранее отмеченные № 787, № 687, № 694 и № 2790-п/1.",
+      "observations": [
+        {
+          "status": "no_new_confirmed_change_in_accessible_sources",
+          "scope": "tracked_acts_222_493_821_494_1060_122gd",
+          "request_groups": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "documents": [
+            "приказ № 222/493",
+            "приказ № 821/494",
+            "постановление № 1060",
+            "Закон Самарской области № 122-ГД"
+          ],
+          "observation": "Новых однозначно подтверждённых поправок за 08–14.12.2026 не обнаружено. Это не доказывает отсутствие изменений, поскольку первичные правовые порталы недоступны."
+        },
+        {
+          "status": "no_card_change",
+          "scope": "sfr",
+          "official_url": "https://sfr.gov.ru/branches/samara/info/~2026/12/08/14692?info_category=1",
+          "observation": "Официальная страница СФР содержит размеры федерального единого пособия и выплаты из маткапитала, включая будущие значения 2027 года. Эти данные не относятся к шести региональным карточкам Самарской области и не применялись к ним."
+        },
+        {
+          "status": "no_card_change",
+          "scope": "sociosam",
+          "official_url": "https://sociosam.ru/",
+          "observation": "На доступной странице sociosam.ru за 08–14.12.2026 новых изменений условий региональных семейных мер не опубликовано."
+        },
+        {
+          "status": "needs_review",
+          "source_item": "additional-municipal-togliatti-2920",
+          "request_groups": [
+            20,
+            29
+          ],
+          "jurisdiction": "городской округ Тольятти",
+          "document": "Постановление администрации городского округа Тольятти от 27.11.2026 № 2920-п/1",
+          "observation": "Прямой официальный сайт Тольятти вновь недоступен. Ранее найденное административное изменение не подтверждает изменение права или суммы выплаты; карточка не создавалась."
         },
         {
           "status": "needs_review",
