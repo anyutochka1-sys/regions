@@ -1,337 +1,337 @@
 {
   "pravo": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "sfr": {
-    "sha256": "99a1f387d8990ef95ecf2d70f2518cd0b6c91cf1906ff1446b65ed8876d3ec5d",
-    "checked": "2026-12-24",
+    "sha256": "3716b98f6324c70862e674f073f15f38b2497051b7dab84a2cf2b3644a26ca42",
+    "checked": "2026-12-25",
     "ok": true
   },
   "krsk-law": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "krsk-gov": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "samara-gov": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "samara-law": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "nso-social": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "nso-gov": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "samara-governor": {
     "sha256": "b29762277ce89204bfec18e54315f53a5d5f76fbd2d799a38d72f462441a91ab",
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": true
   },
   "samara-edu": {
-    "sha256": "a4c47e3b6a494071506ad2ea8d2a5a513f2f8acb30e0ad6122e0a791722ae986",
-    "checked": "2026-12-24",
-    "ok": true
+    "checked": "2026-12-25",
+    "ok": false,
+    "error": "<urlopen error timed out>"
   },
   "krsk-prosecutor": {
-    "sha256": "c830762cc7eaec17526b2a59fc4867b7af02c4f2a4a7605c272da194a41adcc4",
-    "checked": "2026-12-24",
+    "sha256": "3cb966460af1c460ab364c81ef68e460bdf8674eaf48e61e47816bd22bb91eb6",
+    "checked": "2026-12-25",
     "ok": true
   },
   "krsk-gov-channel": {
-    "sha256": "5288b98fe9d24f30210a91b01dc47838438f5d04e30bb6d4c0541b1d282ef659",
-    "checked": "2026-12-24",
+    "sha256": "a930dd27aee667e2883e88c7899c133102bd4cad9c713ac97700bdf76899b5fc",
+    "checked": "2026-12-25",
     "ok": true
   },
   "krsk-gazette": {
-    "sha256": "3ba3d12a9078ef1c8d02b3607dd3c96d582f4abf306e436327389c150ab7c238",
-    "checked": "2026-12-24",
+    "sha256": "d792b814613a4aaf37cfe1ef012f48a563679ffca8d6394f78b43aa0a97ea029",
+    "checked": "2026-12-25",
     "ok": true
   },
   "krsk-city": {
-    "sha256": "53fb3b14ae15d96322274159803add2893a199097fee06485e1b821774829687",
-    "checked": "2026-12-24",
+    "sha256": "51d3a9dfef46869978edef3e90a3cfbf0ffe6dd6e6c9880d41febbcfbd09f1e2",
+    "checked": "2026-12-25",
     "ok": true
   },
   "krsk-city-edu": {
-    "sha256": "aae6f40eb529d9353e880267f29c68b8a0d8ec6b56ec8ada8d4b16b7217168db",
-    "checked": "2026-12-24",
+    "sha256": "522f0f1c23333f92649234113792091ab4fed7ed791afa7db9260cc91f493572",
+    "checked": "2026-12-25",
     "ok": true
   },
   "krsk-college": {
-    "sha256": "cf87f32ce229b3529bdb2836e52fe19004bd89bb58889b2fdfb6978e99d81654",
-    "checked": "2026-12-24",
+    "sha256": "ed563ade701e648d5b348b7d9aec0c7af6156d93c2c3e30bbf4a5cc150be56c7",
+    "checked": "2026-12-25",
     "ok": true
   },
   "samara-social-services": {
-    "sha256": "177ca8638f5a01e4bbbd1bbd83ae39e6bb9645609e5c42dc982b90bcb1298866",
-    "checked": "2026-12-24",
+    "sha256": "2edcbc8f0ec7cf5d5525457fd35ddc6f002e319926ece17cc41d051a276b4393",
+    "checked": "2026-12-25",
     "ok": true
   },
   "krsk-csp": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
   },
   "krsk-rcss": {
-    "sha256": "9142df5b176a12cc32c95d6a08c2c17c0c83180e0613300a891a990907dddb1c",
-    "checked": "2026-12-24",
+    "sha256": "6caaa4b607bca691d2214aef245c106e7a29ec90ebae6e944d2ba19bfe61ed44",
+    "checked": "2026-12-25",
     "ok": true
   },
   "perm-csv": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
   },
   "perm-csv-www": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
   },
   "perm-law": {
-    "sha256": "cf5e28c14bffef61bf2d0af36bac73f56546b430f2cdbabe7805d79e4a96428a",
-    "checked": "2026-12-24",
+    "sha256": "679a87cea338173e998e0ff2e252c749121229d8bf14c9ccd5d53fab7c1927df",
+    "checked": "2026-12-25",
     "ok": true
   },
   "perm-museum": {
     "sha256": "88df0184745170516dea192dad0d4dea435be1489350016741a2d0768671129c",
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": true
   },
   "perm-zoo": {
-    "sha256": "48400999f9d817fe467f1d77ac693afab4fbe6f32cd6f21cc9874767db7f1cd3",
-    "checked": "2026-12-24",
+    "sha256": "dd6a6a55a1bd0112bf48c4c627d3017606bc11b06d6f9d34a810f0bd907281eb",
+    "checked": "2026-12-25",
     "ok": true
   },
   "tatar-social": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "tyumen-msp": {
-    "sha256": "5ab9769c5ffbcff63ff98bb7dffe01c4415f820b8f0ee196fdefd3f95a1c8b51",
-    "checked": "2026-12-24",
-    "ok": true
+    "checked": "2026-12-25",
+    "ok": false,
+    "error": "<urlopen error timed out>"
   },
   "buryatia-cspn": {
-    "sha256": "81b81e2629fe984be91d36b40b3f0f9632d8027ddcf63e8f7e88d2dd08f518a7",
-    "checked": "2026-12-24",
-    "ok": true
+    "checked": "2026-12-25",
+    "ok": false,
+    "error": "<urlopen error timed out>"
   },
   "buryatia-cspn-www": {
-    "sha256": "b2b6c7b6b639947971ba231f72a8d30f265db503ad598600546c6a36221bdf55",
-    "checked": "2026-12-24",
-    "ok": true
+    "checked": "2026-12-25",
+    "ok": false,
+    "error": "<urlopen error timed out>"
   },
   "yakutia-uszn": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "HTTP Error 403: Forbidden"
   },
   "yakutia-parliament-media": {
-    "sha256": "d17691779798dcfd07f62e88fbd35b36026970514cee096bc646ff23d06f96fe",
-    "checked": "2026-12-24",
+    "sha256": "6698a427e0f764163a7eeb1ea89daa10052312c021b794f90c860e24f2d6c772",
+    "checked": "2026-12-25",
     "ok": true
   },
   "far-east-www-mihuszn-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "far-east-uszn-svob-ru": {
-    "sha256": "fbc516f4cdbddbf0fddb2d1d9f0ca0673111f65a08d2e3dfb9e38bd788423fa7",
-    "checked": "2026-12-24",
+    "sha256": "f3a75204780cbfb68b9851e99639e9f14b1fd4a6350adb66e897ffc3c5577f6a",
+    "checked": "2026-12-25",
     "ok": true
   },
   "far-east-soczashita-chita-ru": {
-    "sha256": "fb378b8096cca2d650275c4619272ec5c6fe83878b1d2b4b136b1c27a20358a4",
-    "checked": "2026-12-24",
+    "sha256": "4215e694a3070bfb54a371ca51a2d52dba5dbba25aeb6c962c5083788bb959d4",
+    "checked": "2026-12-25",
     "ok": true
   },
   "far-east-zskk-ru": {
-    "sha256": "4c9cbfc4370e25955e17d84020d9df037e1938fec1bb3d9582b01f5d1727412d",
-    "checked": "2026-12-24",
+    "sha256": "37f149a949782b6ace11faa5557f2f94e08bebb1ddc1eb42835fae49a1c2f6b4",
+    "checked": "2026-12-25",
     "ok": true
   },
   "far-east-www-mydoc49-ru": {
     "sha256": "a47511497c17f296949778a16208ee92d0c50e4050e7ccb40e9916526e30b544",
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": true
   },
   "far-east-xn--h1alcedd-xn--d1aqf-xn--p1ai": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "HTTP Error 403: Forbidden"
   },
   "far-east-cspnpk-ru": {
-    "sha256": "50858d8b9ae1713b44c8582f37a168bd417194eb9a3b191be9891a92841e942a",
-    "checked": "2026-12-24",
+    "sha256": "7ce6707ae6bb0828c513f981c6fb2c722594892023b280030c8d6f65e0dcf01f",
+    "checked": "2026-12-25",
     "ok": true
   },
   "far-east-deti-gov-ru": {
-    "sha256": "11693449f082bc610a962bc8523a580d71ff8ee7a23294cf02413e2dedef41e7",
-    "checked": "2026-12-24",
+    "sha256": "4674cd782c92cf143df727050b5b1a74dbb7c1a59a4436951c02a32064fed45e",
+    "checked": "2026-12-25",
     "ok": true
   },
   "far-east-msz-sakhalin-gov-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "far-east-minzdrav-sakhalin-gov-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "far-east-mszn27-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "far-east-kgkucspnkms-mszn27-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "far-east-mfc27-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "far-east-duma-khv-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "regions-oct14-usznval-ru": {
-    "sha256": "cc6e69397c70fbd5fbcd46c6f8d510d27aabe84c8d71367e1ba2699e711e8be8",
-    "checked": "2026-12-24",
-    "ok": true
+    "checked": "2026-12-25",
+    "ok": false,
+    "error": "<urlopen error timed out>"
   },
   "regions-oct14-belregion-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "regions-oct14-zakonbelregion-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "regions-oct14-mso-kursk-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "HTTP Error 403: Forbidden"
   },
   "regions-oct14-adm2-rkursk-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "HTTP Error 403: Forbidden"
   },
   "regions-oct14-mydocuments36-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "regions-oct14-www-govvrn-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "regions-oct14-xn--80aapampemcchfmo7a3c9ehj-xn--p1ai": {
-    "sha256": "991f23c8885cf7f8c7a8148e8897631a645ba2327c4ac4f0a3460bda21b0bb3d",
-    "checked": "2026-12-24",
+    "sha256": "2528240f5b00bafc38adb8c35dda6f9d78c426cb76e2c1b42c0af844cc547b81",
+    "checked": "2026-12-25",
     "ok": true
   },
   "regions-oct14-schekino-ru": {
-    "checked": "2026-12-24",
-    "ok": false,
-    "error": "<urlopen error timed out>"
+    "sha256": "77db075ca4d8f8efbf08443d7d1bfc9ed4b68aa65d20c21d895bd6c9c1b49695",
+    "checked": "2026-12-25",
+    "ok": true
   },
   "regions-oct14-xn--80atapud1a-xn--p1ai": {
-    "sha256": "8cdccb6c1b7fbf8c71eaa095422192df2440e938b1f647c6babb9fec77303165",
-    "checked": "2026-12-24",
+    "sha256": "bd3f40debf54394590fd6ef541ba98b6df1dc99f13c946af4d189703637fccf4",
+    "checked": "2026-12-25",
     "ok": true
   },
   "regions-oct14-www-xn--80atapud1a-xn--p1ai": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.xn--80atapud1a.xn--p1ai'. (_ssl.c:1081)>"
   },
   "regions-oct14-uspnongudai-ru": {
-    "sha256": "74c0bd7b725f231384c32f166b4fccee461f270a5616083bab19e821d3a30c96",
-    "checked": "2026-12-24",
+    "sha256": "4c40e2e97e395c065c6cdd511fcb76bc4db85908be063b3bbbb95d686e4b4dfa",
+    "checked": "2026-12-25",
     "ok": true
   },
   "regions-oct14-www-uspnongudai-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
   },
   "regions-oct14-rubtsovsk-org": {
-    "sha256": "668ab2fd38cc4b6598fd3c3e43ab909948cf4a84b66aea26f56ee9db5a5047bc",
-    "checked": "2026-12-24",
+    "sha256": "45d24534ff0953b3809245e3dacad4846e638dd18e60ab2531e16680b464d934",
+    "checked": "2026-12-25",
     "ok": true
   },
   "regions-oct14-mfc22-ru": {
-    "sha256": "d85d1205858f11e785b731e28193ef36a1f779b2882a7231b69dbe70c9812e18",
-    "checked": "2026-12-24",
+    "sha256": "fd0cb90bab3ffaadbaa1d85523ef24d278cbbfedfbf28af874ff105175159549",
+    "checked": "2026-12-25",
     "ok": true
   },
   "regions-oct14-pravo-govvrn-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "regions-oct14-talcrb-zdrav36-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
   "80-xn--80azg-xn--80ahqgjaddr-xn--p1ai": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
   },
   "85-mintrud-zo-gov-ru": {
     "sha256": "47f8445f6d2b8d8159038e80bcf36ca6553304d083850a11a8f2e52c04b28c00",
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": true
   },
   "84-khegov-ru": {
-    "sha256": "d8dab3056946c3699420d851c5915d34a38e37f52f8b621be8a505afa194f6f1",
-    "checked": "2026-12-24",
-    "ok": true
-  },
-  "81-sovminlnr-ru": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "ok": false,
     "error": "<urlopen error timed out>"
   },
+  "81-sovminlnr-ru": {
+    "sha256": "de2d70f5259502f2e4ee4fe03416ed72020c7e40a1cc81725344ad6bece4c9bb",
+    "checked": "2026-12-25",
+    "ok": true
+  },
   "86-www-admugansk-ru": {
-    "sha256": "62ea6d038047cb14b0df11bf24e2b59f881289d15e3b330d74bff565591d5b77",
-    "checked": "2026-12-24",
+    "sha256": "049a482eb536f79e156f243459d1167ef19847f18c7e69719f3af83f05feb3d7",
+    "checked": "2026-12-25",
     "ok": true
   },
   "46-kurskpravo-ru": {
-    "sha256": "dc755689ec7ae2a1410b2d041d861c85b37c5569dc0359717be13fb80a72d0f9",
-    "checked": "2026-12-24",
+    "sha256": "01d08d617b837611afa407d3e7aa5747a2a21dd22219a351e741eceeff168851",
+    "checked": "2026-12-25",
     "ok": true
   }
 }
